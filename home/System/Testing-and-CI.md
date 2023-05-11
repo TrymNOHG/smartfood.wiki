@@ -34,10 +34,14 @@ Frontend test are performed using two different test models:
 In out app the frontend unit test are testing the basic functionalities of the specific components. This can be functionalities such as button click, correct input expected or database mocking and testing api calls. The e2e test are used to further test the functionalites of the specific page.
 
 This provides wide coverage throughout classes:
-![image](uploads/2f50d913771b3b67211e1222cc31ee3a/image.png)
+![image](uploads/e662d6b0f1b01677a71391f680f890e1/image.png)
 
 #### Run Frontend tests:
-1. Navigate to the `frontend` directory
+1. Navigate to the `frontend` directory and run:
+
+```
+npm install
+```
 
 2. Run tests 
 
