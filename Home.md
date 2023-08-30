@@ -1,4 +1,4 @@
-    ### IDATT2106
+### IDATT2106
 
 # Group 6<br>
 ### MEMBERS:
