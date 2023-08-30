@@ -1,4 +1,4 @@
-### IDATT2106
+    ### IDATT2106
 
 # Group 6<br>
 ### MEMBERS:
@@ -19,7 +19,7 @@
   - [User tests](User-tests)
   - [System](System)
     - [Source code](Source-Code)
-    - [Testing and CI](Testing-and CI)
+    - [Testing and CI](Testing-and-CI)
     - [Installation Guide](Installation-Guide)
     - [Class diagrams](Class-Diagrams)
     - [Project structure](Project-Structure)
